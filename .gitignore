@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+evidencias/capturas/
+evidencias/chrome-profile/
+test-results/
+

@@ -1,0 +1,15 @@
+name: atividade03-workers
+
+services:
+  prefect-worker:
+    build:
+      context: .
+      dockerfile: Dockerfile.worker
+    restart: unless-stopped
+    environment:
+      PREFECT_API_URL: http://host.docker.internal:4200/api
+      CALANGO_DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@host.docker.internal:5432/${POSTGRES_DB}
+      PYTHONPATH: /opt/prefect
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
