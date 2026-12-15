@@ -21,10 +21,11 @@ EVIDENCIAS = [
     ("05_success_run.png", "6. Coleta concluída com 20 tasks de município."),
     ("06_collection_logs.png", "7. Log da coleta: 20 municípios, 7 suspeitos e nenhuma falha."),
     ("07_automation.png", "8. Automation habilitada para disparar a indenização."),
-    ("09_decision_logs.png", "9. Indenização disparada pela Automation e resultados das 40 apólices."),
-    ("10_failed_run.png", "10. Teste de falha generalizada após as novas tentativas."),
-    ("11_no_indemnity.png", "11. A coleta com falha não disparou a indenização."),
-    ("12_audit_artifact.png", "12. Resultado diário persistido no PostgreSQL para auditoria."),
+    ("07b_automation_trigger.png", "9. Gatilho restrito ao estado Completed do deployment da coleta."),
+    ("09_decision_logs.png", "10. Indenização disparada pela Automation e resultados das 40 apólices."),
+    ("10_failed_run.png", "11. Teste de falha generalizada após as novas tentativas."),
+    ("11_no_indemnity.png", "12. A coleta com falha não disparou a indenização."),
+    ("12_audit_artifact.png", "13. Resultado diário persistido no PostgreSQL para auditoria."),
 ]
 
 
