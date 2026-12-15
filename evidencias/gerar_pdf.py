@@ -13,25 +13,26 @@ SAIDA = RAIZ.parent / "evidencias.pdf"
 
 
 EVIDENCIAS = [
-    ("01_dashboard.png", "1. Prefect Server em execução e painel com o work pool ativo."),
-    ("01b_docker_desktop.png", "2. Docker Desktop com Prefect Server, PostgreSQL e dois workers em execução."),
-    ("02_work_pool.png", "3. Work pool calango-agro com os workers Online."),
-    ("03_secret.png", "4. Secret Block openweathermap-api-key com valor mascarado."),
-    ("04_schedule.png", "5. Deployment da coleta com agenda diária às 06:00."),
-    ("04b_timezone.png", "6. Configuração do schedule no timezone America/Sao_Paulo."),
-    ("05_success_run.png", "7. Coleta real concluída, com tasks dos 20 municípios executadas concorrentemente."),
-    ("06_collection_logs.png", "8. Logs reais com totais e identificação de municípios suspeitos e com falha."),
-    ("07_automation.png", "9. Automation habilitada: coleta Completed dispara o deployment de indenização."),
-    ("08_indemnity_run.png", "10. Flow de indenização disparado pela Automation."),
-    ("09_decision_logs.png", "11. Logs das indenizações, alertas e conferências manuais das 40 apólices."),
-    ("10_failed_run.png", "12. Coleta Failed no teste de falha generalizada, após retries."),
-    ("11_no_indemnity.png", "13. Histórico sem disparo de indenização para a coleta Failed."),
-    ("12_audit_artifact.png", "14. Artifact com o resultado persistido no PostgreSQL e os identificadores de auditoria."),
+    ("01b_docker_desktop.png", "1. Serviços do projeto em execução no Docker Desktop."),
+    ("02_work_pool.png", "2. Work pool calango-agro com dois workers Online."),
+    ("03_secret.png", "3. Secret Block com o valor mascarado."),
+    ("04_schedule.png", "4. Coleta agendada diariamente às 06:00."),
+    ("04b_timezone.png", "5. Agendamento no timezone America/Sao_Paulo."),
+    ("05_success_run.png", "6. Coleta concluída com 20 tasks de município."),
+    ("06_collection_logs.png", "7. Log da coleta: 20 municípios, 7 suspeitos e nenhuma falha."),
+    ("07_automation.png", "8. Automation habilitada para disparar a indenização."),
+    ("09_decision_logs.png", "9. Indenização disparada pela Automation e resultados das 40 apólices."),
+    ("10_failed_run.png", "10. Teste de falha generalizada após as novas tentativas."),
+    ("11_no_indemnity.png", "11. A coleta com falha não disparou a indenização."),
+    ("12_audit_artifact.png", "12. Resultado diário persistido no PostgreSQL para auditoria."),
 ]
 
 
 def rodape(canvas, documento):
     canvas.saveState()
+    canvas.setTitle("Atividade 03 - Prefect - Evidências")
+    canvas.setAuthor("Túllio Maciel da Silva")
+    canvas.setSubject("Orquestração de Workflows - PUC Minas")
     canvas.setFont("Helvetica", 9)
     canvas.drawCentredString(A4[0] / 2, 1.0 * cm, f"Página {documento.page}")
     canvas.restoreState()
